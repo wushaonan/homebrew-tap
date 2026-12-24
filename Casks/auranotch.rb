@@ -1,6 +1,6 @@
 cask "auranotch" do
-  version "1.2.1"
-  sha256 "44976ee624b402b91e326b3a4aaa7a5253b80e921ebd038109593aee8cf72134"
+  version "1.2.2"
+  sha256 "8ca476b1dfe7362d3605bb4f2818e6a1b7865c1978ed996d2c19f3bcb35dbec2"
 
   url "https://github.com/wushaonan/AuraNotch/releases/download/v#{version}/AuraNotch-v#{version}.dmg"
   name "AuraNotch"
